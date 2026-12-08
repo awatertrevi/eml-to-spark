@@ -1,0 +1,44 @@
+X-Unsent: 1
+From: Sender <sender@example.com>
+To: "Jansen, Piet" <piet@example.com>, =?UTF-8?B?SsO8cmdlbiBNw7xsbGVy?= <jm@example.com>
+Cc: info@example.com
+Subject: =?UTF-8?Q?Offerte_2026-001_=E2=82=AC_1.000?=
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="outer"
+
+--outer
+Content-Type: multipart/alternative; boundary="inner"
+
+--inner
+Content-Type: text/plain; charset=utf-8
+
+Beste Piet,
+
+Hierbij de offerte.
+- regel met *sterretjes* en _underscores_
+
+--inner
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>p { color: red }</style></head><body>
+<p>Beste Piet,</p>
+<p>Hierbij de <b>offerte</b> voor caf=C3=A9 *De Ster*.</p>
+<table border=3D"1"><tr><td>Post</td><td>Bedrag</td></tr>
+<tr><td>Werk</td><td>=E2=82=AC 1.000</td></tr></table>
+</body></html>
+
+--inner--
+
+--outer
+Content-Type: application/pdf
+Content-Disposition: attachment; filename*=UTF-8''Offerte%20caf%C3%A9.pdf
+Content-Transfer-Encoding: base64
+
+JVBERi0=
+--outer
+Content-Type: text/plain; name="notitie.txt"
+Content-Disposition: attachment; filename="notitie.txt"
+
+Een notitie.
+--outer--
