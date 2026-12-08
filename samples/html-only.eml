@@ -1,0 +1,25 @@
+From: =?UTF-8?B?SsO8cmdlbiBNw7xsbGVy?= <jm@example.com>
+To: test@example.com
+Subject: =?UTF-8?Q?Offerte_=E2=82=AC_1.000_-_caf=C3=A9?=
+Date: Tue, 08 Dec 2026 10:00:00 +0100
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="outer"
+
+--outer
+Content-Type: multipart/alternative; boundary="inner"
+
+--inner
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHk+PHA+SGFsbG8gPGI+d2VyZWxkPC9iPiAmYW1wOyBjYWbDqTwvcD48cD5Ud2VlZGUgcmVnZWw8L3A+PC9ib2R5PjwvaHRtbD4=
+--inner--
+
+--outer
+Content-Type: application/pdf; name="x.pdf"
+Content-Disposition: attachment; filename="x.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0=
+--outer--
+
